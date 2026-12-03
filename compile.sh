@@ -1,0 +1,1 @@
+gcc -Wall -Wextra -o tree tree.c && ./tree
